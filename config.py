@@ -1,7 +1,7 @@
 import scipy.constants as constants
 from astropy.constants import M_sun
 from colossus.cosmology import cosmology
-
+import numpy as np
 
 """
 PHYSICAL CONSTANTS
@@ -81,3 +81,11 @@ sim_params = {'box_length_x'   : box_length_x,
               'inner_cutoff(p)': cutoff,
               'outer cutoff(c)': max_halo_distance_comoving
             }
+
+"""
+STACKING
+"""
+richness_bins = [0, 10, 14, 20, 30, 45, 60, np.inf]
+mass_bins     = [12.5, 13, 13.5, 14, 14.5, 15]
+radial_bins   = np.logspace(-2,1,15)   #cMpc/h
+
